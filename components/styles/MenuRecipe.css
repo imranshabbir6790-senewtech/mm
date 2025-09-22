@@ -1,0 +1,74 @@
+/* MenuRecipe Component Styles */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+
+.table th, .table td {
+  border: none;
+  padding: 8px;
+}
+
+.table {
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.table thead tr {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+@media (min-width: 768px) {
+  .table-container {
+    overflow-x: visible;
+  }
+}
+
+/* Mobile responsive fixes for screens below 1005px */
+@media (max-width: 1004px) {
+  .mobile-header {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 1rem !important;
+  }
+  .mobile-header h1 {
+    font-size: 1.5rem !important;
+    margin-bottom: 0 !important;
+  }
+  .mobile-header-controls {
+    width: 100% !important;
+    flex-direction: column !important;
+    gap: 0.75rem !important;
+  }
+  .mobile-search {
+    width: 100% !important;
+    max-width: none !important;
+  }
+  .mobile-button {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+  .mobile-table {
+    font-size: 0.75rem !important;
+  }
+  .mobile-table th, .mobile-table td {
+    padding: 0.5rem !important;
+  }
+  .mobile-table .mobile-dietary-tags {
+    font-size: 0.625rem !important;
+    padding: 0.25rem 0.5rem !important;
+  }
+  .mobile-table .mobile-allergen-tags {
+    font-size: 0.625rem !important;
+    padding: 0.25rem 0.5rem !important;
+    min-width: 2.5rem !important;
+  }
+}

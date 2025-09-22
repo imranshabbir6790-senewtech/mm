@@ -1,0 +1,33 @@
+/* Recipes Component Styles */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.table th, .table td {
+  border: none;
+  padding: 8px;
+}
+
+.table {
+  border: none;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.table thead tr {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+@media (min-width: 768px) {
+  .table-container {
+    overflow-x: visible;
+  }
+}
